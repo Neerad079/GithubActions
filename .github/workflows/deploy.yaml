@@ -23,7 +23,7 @@ jobs:
       - name: Build and Test
         run: |
           chmod +x mvnw
-          ./mvnw verify -DskipTests
+          ./mvnw verify
 
   deploy:
     runs-on: ubuntu-latest
